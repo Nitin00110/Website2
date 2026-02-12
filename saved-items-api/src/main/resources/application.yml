@@ -1,0 +1,11 @@
+spring:
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/saveditems}
+      database: saveditems
+
+# OpenAI disabled by default - set OPENAI_API_KEY to enable AI-generated tags
+spring.autoconfigure.exclude: org.springframework.ai.openai.autoconfigure.OpenAiAutoConfiguration
+
+server:
+  port: 8080
